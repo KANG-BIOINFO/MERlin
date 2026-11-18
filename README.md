@@ -3,6 +3,8 @@
 This repository is a research fork of **MERlin**, an extensible pipeline for
 decoding and analyzing MERFISH data. 
 
+![A star-tipped wand sprays colored dots toward an outlined cell.](docs/merlin-illustration.png)
+
 ## Provenance
 
 The project lineage is:
